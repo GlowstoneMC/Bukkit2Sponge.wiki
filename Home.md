@@ -19,5 +19,5 @@ API reference documentation:
 Plugin compatibility test notes:
 
 * [SampleSpongePlugin](https://github.com/deathcap/SampleSpongePlugin) - works; developed for testing
-* [SimpleMail](https://github.com/boformer/SimpleMail) - commands work, /mail clear, /mail read, /mail send Console hi. Sending to users requires player support (GH-9)
+* [SimpleMail](https://github.com/boformer/SimpleMail) - commands work, /mail clear, /mail read, /mail send Console hi. Sending to users requires player support (https://github.com/deathcap/Bukkit2Sponge/issues/9)
 * add your plugin here... (get more plugins from [Sponge's Plugin Development forum](https://forums.spongepowered.org/c/plugins/plugin-development))
